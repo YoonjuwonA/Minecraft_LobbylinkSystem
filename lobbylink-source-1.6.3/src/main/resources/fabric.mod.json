@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "lobbylink",
+	"version": "${version}",
+	"name": "Backrooms Lobby Link",
+	"description": "Client-side companion for the yoon's backrooms lobby website: emote wheel, game HUD, zone sounds. Sends only your own data (name, position, death messages, emotes) and only to the lobby address you enter yourself. Never sends IP, UUID, server address or other players' data.",
+	"authors": [
+		"yoon"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/lobbylink/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.yoon.lobbylink.LobbyLinkClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "lobbylink.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=${loader_min}",
+		"minecraft": "${mc_dep}",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

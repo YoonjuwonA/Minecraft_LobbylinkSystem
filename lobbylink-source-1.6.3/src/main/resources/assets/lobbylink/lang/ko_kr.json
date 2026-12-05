@@ -1,0 +1,8 @@
+{
+  "key.lobbylink.emote": "이모트 휠 (누르고 있다가 떼면 시작)",
+  "key.category.lobbylink.main": "Backrooms Lobby",
+  "key.lobbylink.back": "사망 시 명령어 자동 입력 (/back)",
+  "key.lobbylink.ready": "사이트 준비 완료 / 취소",
+  "key.lobbylink.spectate": "사이트 관전 ↔ 참가 전환",
+  "key.lobbylink.hudedit": "화면 표시 조정 화면 열기 (위치·굵기·색)"
+}

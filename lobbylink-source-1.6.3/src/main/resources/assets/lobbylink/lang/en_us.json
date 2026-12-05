@@ -1,0 +1,8 @@
+{
+  "key.lobbylink.emote": "Emote wheel (hold, then release to play)",
+  "key.category.lobbylink.main": "Backrooms Lobby",
+  "key.lobbylink.back": "Send death command (/back)",
+  "key.lobbylink.ready": "Site: toggle ready",
+  "key.lobbylink.spectate": "Site: toggle spectate / join",
+  "key.lobbylink.hudedit": "Open HUD layout editor"
+}

@@ -1,4 +1,4 @@
-Backrooms Lobby Link
+Lobby Link
 A client-side only Fabric mod for a small private community ("yoon's backrooms", a Discord-friends lobby website with a Backrooms-style mini game). It links your Minecraft client to the lobby website you enter yourself and adds a few cosmetic and HUD features.
 
 A parody, made for fun. The mini game this mod belongs to (survivors on the run from a chasing "entity") was inspired by Nico's Nextbots and is an unofficial fan parody. It is not affiliated with, endorsed by or connected to Nico's Nextbots or its creators, and uses none of that game's assets, code or audio.
